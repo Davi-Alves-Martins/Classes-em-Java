@@ -1,0 +1,43 @@
+public class Produto {
+    private int codigo;
+    private String nome;
+    private double preco;
+    private Categoria categoria;
+
+    public Produto(int codigo, String nome, double preco, Categoria categoria) {
+        this.codigo = codigo;
+        this.nome = nome;
+        this.preco = preco;
+        this.categoria = categoria;
+    }
+
+    public int getCodigo() {
+        return codigo;
+    }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public double getPreco() {
+        return preco;
+    }
+
+    public Categoria getCategoria() {
+        return categoria;
+    }
+
+    public void setPreco(double novopreco) {
+        this.preco = novopreco;
+    }
+
+    public void exibirDetalhes() {
+        System.out.printf(
+                "Exibindo detalhes:\n" +
+                        "Código: %d\n" +
+                        "Nome: %s\n" +
+                        "Preço: %.2f\n" +
+                        "Categoria: %s\n",
+                codigo, nome, preco, categoria);
+    }
+}
